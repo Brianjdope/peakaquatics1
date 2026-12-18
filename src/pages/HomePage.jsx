@@ -39,15 +39,15 @@ const ATHLETE_SLIDES = [
 ]
 
 const FEATURED_SCHOOLS = [
-  'Princeton University', 'University of Texas', 'Harvard University',
-  'Brown University', 'Columbia University', 'West Point',
+  'Princeton University', 'University of Texas', 'Virginia Tech',
+  'Harvard University', 'Brown University', 'Columbia University', 'West Point',
   'Wesleyan University', 'Williams College', 'Bowdoin College',
   'Tufts University', 'Cornell University', 'Northwestern University',
   'New York University', 'Boston University', 'TCNJ',
   'Colgate University', 'University of California San Diego',
   'Lehigh University', 'Holy Cross University', 'Bryant University',
   'University of Maine', 'Carnegie Mellon University', 'Providence College',
-  'Middlebury College', 'Virginia Tech',
+  'Middlebury College',
 ]
 
 const FEATURES = [
