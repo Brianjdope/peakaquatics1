@@ -29,6 +29,7 @@ const SCHOOL_LOGOS = {
   'Carnegie Mellon University':         '/logos/carnegie-mellon.jpg',
   'Providence College':                 '/logos/providence.webp',
   'Middlebury College':                 '/logos/middlebury.svg',
+  'Virginia Tech':                      '/logos/virginia-tech.jpg',
 }
 
 // Fallback color badges for schools not in the image map
@@ -39,6 +40,7 @@ const SCHOOL_FALLBACK = {
   'Holy Cross University':       { abbr: 'HC',    bg: '#602D8C', color: '#fff' },
   'Lafayette College':           { abbr: 'LAF',   bg: '#8B2346', color: '#fff' },
   'Middlebury College':          { abbr: 'MIDD',  bg: '#0a2240', color: '#fff' },
+  'Virginia Tech':               { abbr: 'VT',    bg: '#630031', color: '#E87722' },
   'University of Maine':         { abbr: 'UME',   bg: '#003DA5', color: '#fff' },
   'TCNJ':                        { abbr: 'TCNJ',  bg: '#1E3A6E', color: '#C9A94A' },
   'Columbia University':              { abbr: 'COL',  bg: '#003DA5', color: '#fff' },

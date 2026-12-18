@@ -11,7 +11,7 @@ export const TICKER_ITEMS = [
   ['Madelyn Raguindin', 'Commits to Lafayette College'],
   ['Sebastian Hendrawan', 'Commits to Middlebury College'],
   ['Jeremiah Rhee', 'Commits to Colgate University'],
-  ['Ryker Levi', 'Junior National Qualifier 2025'],
+  ['Ryker Levi', 'Commits to Virginia Tech'],
   ['Harrison Lee', 'Commits to Lehigh University'],
   ['Sienna Plutzer', 'Commits to Holy Cross University'],
 ]
@@ -26,6 +26,7 @@ export const STATS = [
 // Recent athlete milestones — shown in a horizontal scrolling band on the
 // home page. Most recent first. Keep result short & punchy (ALL CAPS in UI).
 export const MILESTONES = [
+  { tag: 'D1 Commitment',            time: 'Virginia Tech', event: 'Division I',    name: 'Ryker Levi',      date: 'Dec 2026' },
   { tag: 'USA National Team',        time: '2026–27',  event: 'Team USA Roster',    name: 'Kate Hurst',      date: 'Aug 2026' },
   { tag: 'National Champion',        time: '8:28.33',  event: '800M Freestyle',     name: 'Kate Hurst',      date: 'Aug 2026' },
   { tag: 'First Winter Junior Cut',  time: '2:05.56',  event: '200M Butterfly',     name: 'Chase Kim',       date: 'Jul 2026' },
@@ -43,6 +44,22 @@ export const MILESTONES = [
 ]
 
 export const ARTICLES = {
+  'ryker-virginia-tech': {
+    tag: 'College Commitment',
+    date: 'December 18, 2026',
+    title: 'Ryker Levi Commits to Virginia Tech',
+    img: '/photos/ryker-levi-virginia-tech.jpg',
+    imgPos: 'center 22%',
+    excerpt: '"I am honored to announce my verbal commitment to Virginia Tech. I\'m proud to join Hokie Nation. Go Hokies!!"',
+    body: [
+      'I am honored to announce my verbal commitment to Virginia Tech.',
+      'Firstly, I would like to thank my Mom and my Dad, my sister, my teammates, and my friends for supporting me along the way, as well as Coach Ken, Phil, Greg Man, and Brian.',
+      'I would like to thank Coach Sergio and Coach Albert and all of the VT staff for giving me this opportunity.',
+      'Lastly I would like to thank God for ultimately helping me throughout this process.',
+      'I\'m proud to join Hokie Nation. Go Hokies!!',
+      'Congratulations Ryker!!',
+    ],
+  },
   'jeremiah-colgate': {
     tag: 'College Commitment',
     date: 'October 26, 2026',
@@ -934,6 +951,7 @@ export const ARTICLES = {
 
 export const NEWS_LIST = [
   { id: 'kate-hurst-national-team-2026', featured: true },
+  { id: 'ryker-virginia-tech' },
   { id: 'jeremiah-colgate' },
   { id: 'scarlet-halloween-2026' },
   { id: 'sebastian-middlebury' },
@@ -1207,6 +1225,7 @@ export const PLACEMENTS = [
   { name: 'Madelyn Raguindin',    school: 'Lafayette College',           year: '2026', photo: '/photos/madelyn-raguindin-lafayette.jpg', photoStyle: { objectPosition: 'center 35%', transform: 'scale(1.28)' } },
   { name: 'Sebastian Hendrawan',  school: 'Middlebury College',          year: '2026', photo: '/photos/sebastian-hendrawan-middlebury.jpg', photoStyle: { objectPosition: 'center 20%' } },
   { name: 'Jeremiah Rhee',        school: 'Colgate University',          year: '2026', photo: '/photos/jeremiah-rhee-colgate-crop.jpg', photoStyle: { objectPosition: 'center 15%' } },
+  { name: 'Ryker Levi',           school: 'Virginia Tech',               year: '2027', photo: '/photos/ryker-levi-virginia-tech-crop.jpg', photoStyle: { objectPosition: 'center 15%' } },
   { name: 'Steven Bendoraitis',   school: 'TCNJ',           photo: '/athletes/steven-bendoraitis.webp', photoStyle: { objectPosition: 'center 10%' } },
   { name: 'Matt Bendoraitis',     school: 'University of Maine',         photo: '/athletes/matt-bendoraitis.webp' },
   { name: 'Kathleen Bendoraitis', school: 'University of Maine',         photo: '/athletes/kathleen-bendoraitis.webp' },
