@@ -1211,6 +1211,7 @@ export const RECORDS_TABLES = {
 export const PLACEMENTS = [
   { name: 'Chloe Kim',            school: 'Princeton University',        photo: '/athletes/chloe-kim.webp', photoStyle: { objectPosition: 'center 5%' } },
   { name: 'Kate Hurst',           school: 'University of Texas',         photo: 'https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/texassports_com/images/2024/9/4/__0014_Hurst_Kate-2024.jpg', photoStyle: { objectPosition: 'center 10%' } },
+  { name: 'Ryker Levi',           school: 'Virginia Tech',               year: '2027', photo: '/photos/ryker-levi-virginia-tech-crop.jpg', photoStyle: { objectPosition: 'center 15%' } },
   { name: 'Richard Poplawski',    school: 'Harvard University',          photo: '/athletes/richard-poplawski.webp', photoStyle: { objectPosition: 'center 8%' } },
   { name: 'Eric Lee',             school: 'Harvard University',          photo: '/athletes/eric-lee.webp', photoStyle: { objectPosition: 'center 8%' } },
   { name: 'Timothy Lee',          school: 'Columbia University',         year: '2026', photo: '/photos/timothy-lee-roster.jpg', photoStyle: { objectPosition: 'center 12%' } },
@@ -1225,7 +1226,6 @@ export const PLACEMENTS = [
   { name: 'Madelyn Raguindin',    school: 'Lafayette College',           year: '2026', photo: '/photos/madelyn-raguindin-lafayette.jpg', photoStyle: { objectPosition: 'center 35%', transform: 'scale(1.28)' } },
   { name: 'Sebastian Hendrawan',  school: 'Middlebury College',          year: '2026', photo: '/photos/sebastian-hendrawan-middlebury.jpg', photoStyle: { objectPosition: 'center 20%' } },
   { name: 'Jeremiah Rhee',        school: 'Colgate University',          year: '2026', photo: '/photos/jeremiah-rhee-colgate-crop.jpg', photoStyle: { objectPosition: 'center 15%' } },
-  { name: 'Ryker Levi',           school: 'Virginia Tech',               year: '2027', photo: '/photos/ryker-levi-virginia-tech-crop.jpg', photoStyle: { objectPosition: 'center 15%' } },
   { name: 'Steven Bendoraitis',   school: 'TCNJ',           photo: '/athletes/steven-bendoraitis.webp', photoStyle: { objectPosition: 'center 10%' } },
   { name: 'Matt Bendoraitis',     school: 'University of Maine',         photo: '/athletes/matt-bendoraitis.webp' },
   { name: 'Kathleen Bendoraitis', school: 'University of Maine',         photo: '/athletes/kathleen-bendoraitis.webp' },
