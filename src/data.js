@@ -48,8 +48,9 @@ export const ARTICLES = {
     tag: 'Competition',
     date: 'December 15, 2026',
     title: '2026 Winter Junior Nationals & December Invitationals',
-    img: '/photos/scarlet-halloween-2026.jpg',
-    imgPos: 'center 45%',
+    img: '/photos/junior-nationals-logo.png',
+    imgPos: 'center',
+    imgStyle: { objectFit: 'contain', background: '#000000' },
     highlight: 'Ethan Reines rewrites the record board with three new team records, and Sienna Cho earns a Winter Junior National cut!',
     excerpt: 'A huge stretch of December racing across three meets — the East Speedo Winter Junior Nationals, the Katie Ledecky Invitational, and the MR CIY FLY HYB Holiday Invitational — brought a flood of lifetime bests and new team records.',
     body: [
@@ -1072,7 +1073,7 @@ export const RECORDS_TABLES = {
     r('100 Back',   p('Ryker Levi',          '50.84',    2025), p('Eric Lee',            '51.84',    2020), p('Matthew Jun',        '52.01',    2024)),
     r('200 Back',   p('Richard Poplawski',   '1:47.78',  2021), p('Eric Lee',            '1:52.28',  2020), p('Yuriel Lee',         '1:53.39',  2024)),
     r('100 Fly',    p('Ryker Levi',          '49.64',    2025), p('Richard Poplawski',   '50.43',    2020), p('Timothy Lee',        '50.63',    2022)),
-    r('200 Fly',    p('Richard Poplawski',   '1:48.61',  2021), p('Chase Kim',           '1:49.44',  2026), p('Timothy Lee',        '1:52.68',  2022)),
+    r('200 Fly',    p('Richard Poplawski',   '1:48.61',  2021), p('Chase Kim',           '1:50.88',  2026), p('Timothy Lee',        '1:52.68',  2022)),
     r('100 Breast', p('Ethan Reines',        '59.11',    2026), p('Connor Hong',         '59.18',    2023), p('Woori Lee',          '1:00.07',  2022)),
     r('200 Breast', p('Eric Lee',            '2:07.42',  2020), p('Connor Hong',         '2:07.77',  2023), p('Ethan Reines',       '2:08.52',  2026)),
     r('200 IM',     p('Richard Poplawski',   '1:50.50',  2021), p('Timothy Lee',         '1:53.89',  2022), p('Connor Hong',        '1:55.51',  2023)),
@@ -1083,20 +1084,20 @@ export const RECORDS_TABLES = {
   // SCY GIRLS 14 & UNDER
   // ═══════════════════════════════════════════════════════════
   'scy-girls-14': buildTable('SCY Girls 14 & Under', [
-    r('50 Free',    p('Elizabeth Mulder',  '23.64',    2026), p('Emma Zhang',          '24.57',    2026), p('Labdron Namgyal',    '24.65',    2025)),
+    r('50 Free',    p('Elizabeth Mulder',  '24.01',    2025), p('Emma Zhang',          '24.57',    2026), p('Labdron Namgyal',    '24.65',    2025)),
     r('100 Free',   p('Chloe Kim',        '51.63',    2022), p('Susie Lee',           '54.31',    2019), p('Rebekah Jung',       '55.67',    2022)),
-    r('200 Free',   p('Chloe Kim',        '1:49.33',  2022), p('Elizabeth Mulder',    '1:52.03',  2026), p('Ava Lan',            '1:53.66',  2026)),
+    r('200 Free',   p('Chloe Kim',        '1:49.33',  2022), p('Ava Lan',             '1:54.69',  2025), p('Susie Lee',          '1:55.16',  2019)),
     r('500 Free',   p('Chloe Kim',        '4:46.80',  2022), p('Ava Lan',             '4:56.56',  2026), p('Susie Lee',          '4:56.80',  2020)),
     r('1000 Free',  p('Chloe Kim',        '9:50.57',  2022), p('Ava Lan',             '10:09.18', 2025), p('Kate Hurst',         '10:12.92', 2020)),
-    r('1650 Free',  p('Chloe Kim',        '16:16.21', 2022), p('Ava Lan',             '16:58.07', 2026), p('Kate Hurst',         '17:01.89', 2020)),
+    r('1650 Free',  p('Chloe Kim',        '16:16.21', 2022), p('Kate Hurst',          '17:01.89', 2020), p('Lauren Muller',      '17:29.81', 2021)),
     r('100 Back',   p('Chloe Kim',        '56.90',    2022), p('Susie Lee',           '56.90',    2020), p('Rebekah Jung',       '58.89',    2022)),
     r('200 Back',   p('Chloe Kim',        '1:59.98',  2022), p('Susie Lee',           '2:03.96',  2019), p('Rebekah Jung',       '2:06.91',  2022)),
     r('100 Fly',    p('Chloe Kim',        '56.94',    2022), p('Jessica Sung',        '57.50',    2025), p('Emma Zhang',         '57.75',    2026)),
     r('200 Fly',    p('Chloe Kim',        '2:02.81',  2022), p('Susie Lee',           '2:05.83',  2019), p('Jessica Sung',       '2:09.26',  2025)),
-    r('100 Breast', p('Stephanie Kim',    '1:04.06',  2024), p('Elizabeth Mulder',    '1:04.20',  2026), p('Emma Zhang',         '1:04.81',  2026)),
-    r('200 Breast', p('Chloe Kim',        '2:16.12',  2022), p('Elizabeth Mulder',    '2:19.42',  2026), p('Madelyn Raguindin',  '2:20.37',  2023)),
+    r('100 Breast', p('Stephanie Kim',    '1:04.06',  2024), p('Emma Zhang',          '1:04.81',  2026), p('Madelyn Raguindin',  '1:06.64',  2023)),
+    r('200 Breast', p('Chloe Kim',        '2:16.12',  2022), p('Madelyn Raguindin',   '2:20.37',  2023), p('Stephanie Kim',      '2:21.68',  2024)),
     r('200 IM',     p('Chloe Kim',        '2:00.01',  2022), p('Emma Zhang',          '2:06.84',  2026), p('Susie Lee',          '2:07.32',  2020)),
-    r('400 IM',     p('Chloe Kim',        '4:13.13',  2022), p('Ava Lan',             '4:27.20',  2026), p('Susie Lee',          '4:28.05',  2019)),
+    r('400 IM',     p('Chloe Kim',        '4:13.13',  2022), p('Ava Lan',             '4:27.39',  2025), p('Susie Lee',          '4:28.05',  2019)),
   ]),
 
   // ═══════════════════════════════════════════════════════════
@@ -1176,7 +1177,7 @@ export const RECORDS_TABLES = {
     r('200 Fly',    p('Chloe Kim',         '1:56.19',  2025), p('Kate Hurst',        '2:00.77',  2024), p('Jessica Sung',       '2:04.17',  2025)),
     r('100 Breast', p('Kayla Rodriguez',   '1:02.38',  2023), p('Stephanie Kim',     '1:03.38',  2025), p('Chloe Kim',          '1:03.51',  2025)),
     r('200 Breast', p('Kayla Rodriguez',   '2:14.33',  2023), p('Stephanie Kim',     '2:15.43',  2025), p('Chloe Kim',          '2:16.12',  2022)),
-    r('200 IM',     p('Chloe Kim',         '1:59.30',  2024), p('Kate Hurst',        '2:03.24',  2023), p('Rebekah Jung',       '2:06.04',  2024)),
+    r('200 IM',     p('Chloe Kim',         '1:59.30',  2024), p('Kate Hurst',        '2:03.24',  2023), p('Rebekah Jung & Sienna Cho', '2:06.04', 2026)),
     r('400 IM',     p('Chloe Kim',         '4:07.11',  2024), p('Kate Hurst',        '4:14.82',  2023), p('Sienna Cho',         '4:23.39',  2026)),
   ]),
 
