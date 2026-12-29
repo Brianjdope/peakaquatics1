@@ -44,6 +44,22 @@ export const MILESTONES = [
 ]
 
 export const ARTICLES = {
+  'scarlet-rutgers-2026': {
+    tag: 'Competition',
+    date: 'December 20, 2026',
+    title: '2026 Scarlet Racing for Rutgers',
+    img: '/photos/scarlet-rutgers-2026.jpg',
+    imgPos: 'center 32%',
+    highlight: 'Joshua Reines breaks 2:00 in the 200 Yard Breaststroke for a new program record, and Harrison Trokhan earns his first Futures cuts!',
+    excerpt: 'Three days of fast racing at the Scarlet Racing for Rutgers meet — headlined by Joshua Reines dipping under 2:00 in the 200 Yard Breaststroke, Harrison Trokhan\'s first Futures cuts, and lifetime bests pouring in across the board.',
+    body: [
+      'December 18–20, 2026 — our athletes turned in a stellar three days at the Scarlet Racing for Rutgers meet, with Futures cuts, a program record, and lifetime bests from top to bottom.',
+      'Day one (12/18): Ava Lan opened with lifetime bests in the 1000 Yard Freestyle (10:08.21) and the 200 Yard IM (2:07.30). Matthew Jun dropped a 1.25-second best in the 200 Yard IM (1:50.27) and added a 21.62 in the 50 Yard Freestyle. Harrison Trokhan made his first Futures cut in the 1000 Yard Freestyle, going 9:34.09 and dropping over 13 seconds, then added bests in the 200 Yard IM (1:57.99, −0.63) and the 200 Yard Freestyle (1:46.12, −1.0+). Sebastian Hendrawan dropped a 1.42-second best in the 200 Yard Freestyle (1:42.50).',
+      'Day two (12/19): Joshua Reines broke 2:00 in the 200 Yard Breaststroke, touching in 1:59.02 (−2.36) for a new program record. Sean Darder also went under 2:04 in the same event, posting a 2:03.42 (−0.77). Ava Lan dropped a huge 2.31-second best in the 500 Yard Freestyle (4:54.24), Harrison Trokhan carved 10.28 seconds off his 400 Yard IM for his second Futures cut (4:06.23), and Chase Kim dropped 1.95 seconds in the 100 Yard Backstroke (51.87). Milo Pfeifer broke 4:10 in the 400 Yard IM (4:09.99, −3.06), and Aaron Hong went under 53 in the 100 Yard Butterfly (52.83).',
+      'Day three (12/20): Harrison Trokhan closed out a monster meet with a 16:01.80 in the 1650 Yard Freestyle, dropping over 35 seconds, plus a 2.18-second best in the 200 Yard Backstroke (1:52.16). Sean Darder dropped a best in the 100 Yard Breaststroke (56.22, −0.77), and Ethan Reines posted a 1:51.85 in the 200 Yard Butterfly.',
+      'Congratulations to all of our swimmers on an outstanding meet!',
+    ],
+  },
   'winter-championships-2026': {
     tag: 'Competition',
     date: 'December 15, 2026',
@@ -968,6 +984,7 @@ export const ARTICLES = {
 
 export const NEWS_LIST = [
   { id: 'kate-hurst-national-team-2026', featured: true },
+  { id: 'scarlet-rutgers-2026' },
   { id: 'winter-championships-2026' },
   { id: 'ryker-virginia-tech' },
   { id: 'jeremiah-colgate' },
@@ -1156,7 +1173,7 @@ export const RECORDS_TABLES = {
     r('100 Fly',    p('Ryker Levi',          '46.94',    2026), p('Richard Poplawski',   '48.16',    2024), p('Harrison Lee',         '48.80',    2026)),
     r('200 Fly',    p('Richard Poplawski',   '1:46.59',  2023), p('Eric Lee',            '1:47.49',  2022), p('Ryker Levi',           '1:47.52',  2026)),
     r('100 Breast', p('Dimitri Melnikov',    '54.75',    2025), p('Doyee Kim',           '54.91',    2024), p('Eric Lee',             '55.04',    2024)),
-    r('200 Breast', p('Dimitri Melnikov',    '2:00.26',  2025), p('Joshua Reines',       '2:00.34',  2026), p('Eric Lee',            '2:00.62',  2022)),
+    r('200 Breast', p('Joshua Reines',       '1:59.02',  2026), p('Dimitri Melnikov',    '2:00.26',  2025), p('Eric Lee',            '2:00.62',  2022)),
     r('200 IM',     p('Eric Lee',            '1:46.66',  2023), p('Richard Poplawski',   '1:47.87',  2022), p('Timothy Lee',          '1:49.61',  2025)),
     r('400 IM',     p('Eric Lee',            '3:49.01',  2023), p('Richard Poplawski',   '3:49.55',  2023), p('Timothy Lee',          '3:58.37',  2024)),
   ]),
@@ -1168,7 +1185,7 @@ export const RECORDS_TABLES = {
     r('50 Free',    p('Chloe Kim',         '23.28',    2025), p('Jessica Wolf',      '23.48',    2026), p('Elizabeth Mulder',   '23.64',    2026)),
     r('100 Free',   p('Jessica Wolf',      '50.19',    2026), p('Chloe Kim',         '51.42',    2023), p('Grace Lee',          '51.67',    2022)),
     r('200 Free',   p('Chloe Kim',         '1:47.52',  2024), p('Kate Hurst',        '1:47.95',  2023), p('Jessica Wolf',       '1:50.51',  2026)),
-    r('500 Free',   p('Chloe Kim',         '4:42.33',  2024), p('Kate Hurst',        '4:43.46',  2023), p('Sienna Cho',         '4:55.14',  2026)),
+    r('500 Free',   p('Chloe Kim',         '4:42.33',  2024), p('Kate Hurst',        '4:43.46',  2023), p('Ava Lan',            '4:54.24',  2026)),
     r('1000 Free',  p('Kate Hurst',        '9:34.03',  2023), p('Chloe Kim',         '9:42.69',  2022), p('Sienna Cho',         '10:04.94', 2026)),
     r('1650 Free',  p('Chloe Kim',         '16:00.21', 2024), p('Kate Hurst',        '16:08.25', 2023), p('Ava Lan',            '16:58.07', 2026)),
     r('100 Back',   p('Chloe Kim',         '54.37',    2025), p('Taylor Leishman',   '54.97',    2026), p('Rebekah Jung',       '56.99',    2025)),
