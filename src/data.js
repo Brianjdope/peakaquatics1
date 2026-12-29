@@ -49,7 +49,7 @@ export const ARTICLES = {
     date: 'December 20, 2026',
     title: '2026 Scarlet Racing for Rutgers',
     img: '/photos/scarlet-rutgers-2026.jpg',
-    imgPos: 'center 48%',
+    imgPos: 'center 60%',
     highlight: 'Joshua Reines breaks 2:00 in the 200 Yard Breaststroke for a new program record, and Harrison Trokhan earns his first Futures cuts!',
     excerpt: 'Three days of fast racing at the Scarlet Racing for Rutgers meet — headlined by Joshua Reines dipping under 2:00 in the 200 Yard Breaststroke, Harrison Trokhan\'s first Futures cuts, and lifetime bests pouring in across the board.',
     body: [
